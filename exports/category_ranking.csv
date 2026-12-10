@@ -1,0 +1,12 @@
+currency,rank,category,total_expenses,share_of_expenses_pct,currency_expense_total
+EUR,1,rent,2850.00,80.14,3556.35
+EUR,2,food,238.80,6.71,3556.35
+EUR,3,utilities,126.45,3.56,3556.35
+EUR,4,education,120.00,3.37,3556.35
+EUR,5,transport,109.20,3.07,3556.35
+EUR,6,entertainment,83.00,2.33,3556.35
+EUR,7,health,28.90,0.81,3556.35
+GBP,1,transport,15.00,100.00,15.00
+USD,1,education,80.00,52.12,153.50
+USD,2,entertainment,45.00,29.32,153.50
+USD,3,food,28.50,18.57,153.50
