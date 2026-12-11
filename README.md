@@ -2,7 +2,7 @@
 
 This extends my Practice 1 budget manager. It reads a transactions CSV with pandas, checks the data, and prints a few summaries (overview, monthly summary, expense ranking with percentages). It can filter by month and category and export the reports as CSV.
 
-**Commit ID of the reviewed version:** `<fill in after push>`
+**Commit ID of the reviewed version:** `56fea590f26a71614ba2767e9d96978aeb18ae4c`
 
 ## Setup
 
